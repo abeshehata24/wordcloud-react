@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/wordcloud-react/static/css/main.0821e17a.css",
+    "main.js": "/wordcloud-react/static/js/main.bae98dbf.js",
+    "index.html": "/wordcloud-react/index.html",
+    "main.0821e17a.css.map": "/wordcloud-react/static/css/main.0821e17a.css.map",
+    "main.bae98dbf.js.map": "/wordcloud-react/static/js/main.bae98dbf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0821e17a.css",
+    "static/js/main.bae98dbf.js"
+  ]
+}
